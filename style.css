@@ -1,0 +1,150 @@
+/* General Styles */
+body {
+
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+   background-image: url("income-and-expenses-spot.jpg");
+  background-size: cover;
+  background-position: center;
+     font-family: 'Poppins', sans-serif;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin-top: 40px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  
+ 
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* Summary Section */
+.summary {
+  display: flex;
+  margin-top: 40px;
+  gap: 3px;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 30px;
+  background-color: rgb(154, 154, 231);
+  border-radius: 6px;
+  font-weight:lighter;
+  border: solid 1px;
+    
+
+   }
+   .summary div {
+     border: solid 1px;
+     border-color: black;
+       background-color: rgb(48, 48, 233);
+      padding: 10px;
+      border-radius: 6px;
+      color:white;
+       font-family: 'Poppins', sans-serif;
+
+
+
+   }
+
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Filters */
+.filters {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Entry List */
+#entryList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#entryList li {
+  display: flex;
+  justify-content: space-between;
+  background: #f9f9f9;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.actions {
+  display: flex;
+  gap: 5px;
+}
+
+.actions button {
+  padding: 5px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.income {
+  color: green;
+  font-weight: bold;
+}
+
+.expense {
+  color: red;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  .summary {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+}

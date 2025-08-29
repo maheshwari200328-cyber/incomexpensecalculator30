@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Income & Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Income & Expense Calculator</h1>
+
+    <!-- Balance Summary -->
+    <div class="summary">
+      <div>Total Income: ₹<span id="totalIncome">0</span></div>
+      <div>Total Expense: ₹<span id="totalExpense">0</span></div>
+      <div>Net Balance: ₹<span id="netBalance">0</span></div>
+    </div>
+
+    <!-- Add Entry Form -->
+    <div class="form">
+      <input type="text" id="desc" placeholder="Enter description" />
+      <input type="number" id="amount" placeholder="Enter amount" />
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <div class="btn-group">
+        <button id="addBtn">Add</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+      <label><input type="radio" name="filter" value="all" checked> All</label>
+      <label><input type="radio" name="filter" value="income"> Income</label>
+      <label><input type="radio" name="filter" value="expense"> Expense</label>
+    </div>
+
+    <!-- Entries List -->
+    <ul id="entryList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
